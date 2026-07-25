@@ -63,6 +63,7 @@ class UserRegistrationForm(UserCreationForm):
             raise forms.ValidationError('This handle is already taken.')
         return handle
 
+# Add custom CSS classes to login form fields.
 class StyledAuthenticationForm(AuthenticationForm):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
