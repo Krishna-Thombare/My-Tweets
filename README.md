@@ -1,4 +1,5 @@
-# MyTweets
+# MyTweets - Django
+---
 
 ## 📌**Overview:**
 My Tweets is a full-stack Django-based web application that allows users to create, manage, and share tweets with image uploads. The platform features user 
